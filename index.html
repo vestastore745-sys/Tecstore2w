@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Interactiva & Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header class="navbar">
+    <h1>TechStore</h1>
+    <div class="nav-controls">
+      <input type="text" id="buscador" placeholder="Buscar productos...">
+      <button id="toggle-theme">🌙 Modo Oscuro</button>
+      <button id="btn-carrito">🛒 Carrito (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="main-container">
+    <aside class="sidebar">
+      <h3>Categorías</h3>
+      <ul id="filtros-categoria">
+        <li class="active" data-categoria="todas">Todas</li>
+        <li data-categoria="laptops">Laptops</li>
+        <li data-categoria="telefonos">Teléfonos</li>
+        <li data-categoria="accesorios">Accesorios</li>
+      </ul>
+    </aside>
+
+    <section class="productos-grid" id="contenedor-productos"></section>
+  </main>
+
+  <!-- Modal del Carrito -->
+  <div id="modal-carrito" class="modal hidden">
+    <div class="modal-content">
+      <span id="cerrar-modal" class="close-btn">&times;</span>
+      <h3>Tu Carrito</h3>
+      <div id="elementos-carrito"></div>
+      <p>Total: $<span id="total-precio">0</span></p>
+      <button onclick="enviarAWhatsApp()">Finalizar Compra por WhatsApp</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>S
